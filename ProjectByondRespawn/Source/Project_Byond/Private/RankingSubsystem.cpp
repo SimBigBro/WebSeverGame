@@ -71,6 +71,9 @@ void URankingSubsystem::AddRankingScore(FGameResult NewScore)
 {
 	
 	if (NewScore.Date.IsEmpty())
+	{
+		NewScore.Date = FDateTime::UtcNow().ToIso8601();
+	}
 
 	FString JSonBody = MakeJsonFromGameResult(NewScore);
 
