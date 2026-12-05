@@ -1,0 +1,16 @@
+/ProjectByondRespawn/Binaries/
+/ProjectByondRespawn/DerivedDataCache/
+/ProjectByondRespawn/Intermediate/
+/ProjectByondRespawn/Saved/
+
+# Visual Studio 및 .NET 생성 파일
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# 로컬 비밀 설정 및 DB 파일
+secrets.json
+*.mdf
+*.ldf
